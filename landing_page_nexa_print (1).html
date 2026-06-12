@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa Print | Impresión 3D Personalizada</title>
+    <!-- Tailwind CSS para diseño rápido y responsivo -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons para iconos minimalistas y modernos -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        /* Estilos personalizados mínimos para asegurar transiciones suaves y estética premium */
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+        .text-dark {
+            color: #1F2937;
+        }
+        .bg-detail {
+            background-color: #F3F4F6;
+        }
+        .accent-blue {
+            color: #2563EB;
+        }
+        .btn-shadow {
+            box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.2);
+        }
+        .card-shadow {
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card-shadow:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+<body class="bg-white text-dark antialiased">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+            <!-- Logo Nexa Print -->
+            <a href="#" class="flex items-center space-x-2">
+                <!-- SVG minimalista de cubo/impresión estilizado -->
+                <svg class="w-8 h-8 text-[#2563EB]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                    <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                    <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                </svg>
+                <span class="text-xl font-bold tracking-tight text-dark">Nexa<span class="text-[#2563EB]">Print</span></span>
+            </a>
+
+            <!-- Botón de Acción Principal Desktop -->
+            <a href="https://wa.me/5491173646548" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center space-x-2 bg-[#2563EB] hover:bg-blue-700 text-white font-semibold px-4 py-2 rounded-xl transition duration-200 btn-shadow text-sm">
+                <i data-lucide="phone" class="w-4 h-4"></i>
+                <span>Presupuesto rápido</span>
+            </a>
+
+            <!-- Pequeña etiqueta de estado en móvil -->
+            <a href="https://wa.me/5491173646548" target="_blank" class="sm:hidden text-xs bg-blue-50 text-[#2563EB] font-semibold px-2.5 py-1.5 rounded-full flex items-center space-x-1">
+                <span class="w-2 h-2 bg-green-500 rounded-full inline-block animate-pulse"></span>
+                <span>Online</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative py-12 md:py-20 overflow-hidden bg-gradient-to-b from-blue-50/50 to-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            
+            <!-- Badge sutil -->
+            <div class="inline-flex items-center space-x-1.5 bg-blue-50 border border-blue-100 px-3 py-1.5 rounded-full mb-6">
+                <span class="text-xs font-semibold text-[#2563EB] tracking-wider uppercase">Fabricación 3D en Argentina</span>
+            </div>
+
+            <!-- Título Principal -->
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight text-gray-900 mb-6 leading-tight">
+                Nexa <span class="text-[#2563EB]">Print</span>
+            </h1>
+
+            <!-- Subtítulo descriptivo -->
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto mb-8 leading-relaxed">
+                Impresión 3D personalizada para proyectos, repuestos, decoración y accesorios. Llevamos tus ideas al mundo físico con la máxima precisión.
+            </p>
+
+            <!-- CTA Central -->
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="https://wa.me/5491173646548" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center space-x-3 bg-[#2563EB] hover:bg-blue-700 text-white font-bold px-8 py-4 rounded-2xl transition duration-200 btn-shadow text-base md:text-lg">
+                    <i data-lucide="message-square" class="w-5 h-5"></i>
+                    <span>Solicitar Presupuesto</span>
+                </a>
+                <a href="#accesos-rapidos" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-gray-50 hover:bg-gray-100 text-gray-700 font-semibold px-8 py-4 rounded-2xl border border-gray-200 transition duration-200 text-base">
+                    <span>Ver accesos rápidos</span>
+                    <i data-lucide="arrow-down" class="w-4 h-4"></i>
+                </a>
+            </div>
+
+            <!-- Indicadores rápidos de confianza -->
+            <div class="grid grid-cols-3 gap-2 max-w-lg mx-auto mt-12 pt-8 border-t border-gray-100 text-xs md:text-sm text-gray-500 font-medium">
+                <div class="flex items-center justify-center space-x-1">
+                    <i data-lucide="clock" class="w-4 h-4 text-[#60A5FA]"></i>
+                    <span>Atención en el día</span>
+                </div>
+                <div class="flex items-center justify-center space-x-1">
+                    <i data-lucide="shield-check" class="w-4 h-4 text-[#60A5FA]"></i>
+                    <span>Garantía de diseño</span>
+                </div>
+                <div class="flex items-center justify-center space-x-1">
+                    <i data-lucide="truck" class="w-4 h-4 text-[#60A5FA]"></i>
+                    <span>Envíos seguros</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ACCESOS RÁPIDOS (Tarjetas grandes para celular) -->
+    <section id="accesos-rapidos" class="py-12 bg-[#F3F4F6]/50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900">Accesos Rápidos</h2>
+                <p class="text-sm md:text-base text-gray-500 mt-2">Todo lo que necesitas al alcance de un toque</p>
+            </div>
+
+            <!-- Grid de 4 tarjetas grandes e interactivas -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <!-- 1. Catálogo -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow flex flex-col justify-between h-52">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="p-3 bg-blue-50 text-[#2563EB] rounded-xl">
+                                <i data-lucide="book-open" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Catálogo</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base">Explorá todos nuestros productos ya listos y diseñados para vos.</p>
+                    </div>
+                    <a href="https://instant-specialwebs.github.io/Nexa.Print/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between bg-gray-50 hover:bg-blue-50 hover:text-[#2563EB] text-gray-700 font-semibold px-4 py-3 rounded-xl border border-gray-100 transition duration-150">
+                        <span>Ver catálogo</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- 2. Calculadora -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow flex flex-col justify-between h-52">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="p-3 bg-blue-50 text-[#2563EB] rounded-xl">
+                                <i data-lucide="calculator" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Calculadora</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base">Calculá el precio aproximado de tu proyecto ingresando sus parámetros básicos.</p>
+                    </div>
+                    <a href="https://instant-specialwebs.github.io/calculadora-de-precios-/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between bg-gray-50 hover:bg-blue-50 hover:text-[#2563EB] text-gray-700 font-semibold px-4 py-3 rounded-xl border border-gray-100 transition duration-150">
+                        <span>Abrir calculadora</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- 3. Instagram -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow flex flex-col justify-between h-52">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="p-3 bg-blue-50 text-[#2563EB] rounded-xl">
+                                <i data-lucide="instagram" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Instagram</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base">Conocé nuestros trabajos recientes, videos del proceso y novedades diarias.</p>
+                    </div>
+                    <a href="https://www.instagram.com/nexa.print_3d/" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-between bg-gray-50 hover:bg-blue-50 hover:text-[#2563EB] text-gray-700 font-semibold px-4 py-3 rounded-xl border border-gray-100 transition duration-150">
+                        <span>Ver Instagram</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- 4. Curso Gratuito -->
+                <div class="bg-white rounded-2xl p-6 border border-gray-100 card-shadow flex flex-col justify-between h-52">
+                    <div>
+                        <div class="flex items-center space-x-3 mb-3">
+                            <div class="p-3 bg-blue-50 text-[#2563EB] rounded-xl">
+                                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-gray-900">Curso Gratuito</h3>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base">Aprendé los fundamentos esenciales de la impresión 3D en nuestra guía rápida.</p>
+                    </div>
+                    <button onclick="openCourseModal()" class="w-full inline-flex items-center justify-between bg-gray-50 hover:bg-blue-50 hover:text-[#2563EB] text-gray-700 font-semibold px-4 py-3 rounded-xl border border-gray-100 transition duration-150">
+                        <span>Acceder al curso</span>
+                        <i data-lucide="file-text" class="w-4 h-4"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿QUÉ HACEMOS? (6 Tarjetas con iconos minimalistas) -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="text-center mb-12">
+                <span class="text-sm font-semibold text-[#2563EB] tracking-widest uppercase">Especialistas en Impresión</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-1">¿Qué Hacemos?</h2>
+                <p class="text-gray-500 mt-2 max-w-xl mx-auto text-sm md:text-base">Diseñamos y fabricamos una amplia gama de elementos en plástico de alta resistencia y biodegradables.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- 1. Repuestos personalizados -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="wrench" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Repuestos personalizados</h4>
+                        <p class="text-gray-600 text-sm">Componentes difíciles de conseguir creados a medida bajo tus especificaciones técnicas exactas.</p>
+                    </div>
+                </div>
+
+                <!-- 2. Accesorios gamer -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="gamepad-2" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Accesorios gamer</h4>
+                        <p class="text-gray-600 text-sm">Soportes de auriculares, stands de joysticks, organizadores de cables y personalización de setup.</p>
+                    </div>
+                </div>
+
+                <!-- 3. Organización de escritorio -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="layout-grid" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Organización de escritorio</h4>
+                        <p class="text-gray-600 text-sm">Lapiceros modulares, organizadores de tarjetas y bandejas de diseño optimizadas para tu espacio.</p>
+                    </div>
+                </div>
+
+                <!-- 4. Decoración -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="palette" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Decoración</h4>
+                        <p class="text-gray-600 text-sm">Macetas geométricas, lámparas estructuradas, cuadros y figuras coleccionables únicas.</p>
+                    </div>
+                </div>
+
+                <!-- 5. Llaveros personalizados -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="key" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Llaveros personalizados</h4>
+                        <p class="text-gray-600 text-sm">Diseño de merchandising para marcas, eventos especiales o regalos personalizados en cantidad.</p>
+                    </div>
+                </div>
+
+                <!-- 6. Diseños a medida -->
+                <div class="p-6 rounded-2xl bg-white border border-gray-100 card-shadow flex items-start space-x-4">
+                    <div class="p-2.5 bg-blue-50 text-[#2563EB] rounded-lg shrink-0">
+                        <i data-lucide="drafting-compass" class="w-5 h-5"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-lg font-bold text-gray-900 mb-1">Diseños a medida</h4>
+                        <p class="text-gray-600 text-sm">Modelado 3D desde cero a partir de bocetos, planos técnicos o simples conceptos de tu cabeza.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ¿POR QUÉ ELEGIR NEXA PRINT? (Puntos clave) -->
+    <section class="py-16 bg-[#F3F4F6]/40 border-t border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Columna Izquierda Texto -->
+                <div class="lg:col-span-5">
+                    <span class="text-sm font-bold text-[#2563EB] tracking-widest uppercase">Nuestra Promesa</span>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mt-2 mb-6 leading-tight">¿Por qué elegir Nexa Print?</h2>
+                    <p class="text-gray-600 text-base md:text-lg mb-6 leading-relaxed">
+                        Trabajamos cada proyecto con la rigurosidad técnica que garantiza resultados duraderos y un acabado excelente. Tu satisfacción es nuestro principal estándar de calidad.
+                    </p>
+                    <a href="https://wa.me/5491173646548" target="_blank" rel="noopener noreferrer" class="inline-flex items-center space-x-2 bg-[#2563EB] hover:bg-blue-700 text-white font-bold px-6 py-3.5 rounded-xl transition duration-200 text-sm">
+                        <span>Iniciar conversación</span>
+                        <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Columna Derecha Grid de Beneficios -->
+                <div class="lg:col-span-7">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Atención rápida</span>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Diseños personalizados</span>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Impresión de calidad</span>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Presupuestos claros</span>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Producción bajo pedido</span>
+                        </div>
+
+                        <div class="bg-white p-5 rounded-xl border border-gray-100 shadow-sm flex items-center space-x-3.5">
+                            <div class="w-8 h-8 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0">
+                                <i data-lucide="check" class="w-5 h-5"></i>
+                            </div>
+                            <span class="font-semibold text-gray-800 text-sm md:text-base">Asesoramiento integral</span>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CÓMO TRABAJAMOS (Flujo de pasos) -->
+    <section class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="text-center mb-12">
+                <span class="text-sm font-semibold text-[#2563EB] tracking-widest uppercase">Proceso Eficiente</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-1">Cómo Trabajamos</h2>
+                <p class="text-gray-500 mt-2 text-sm md:text-base">Paso a paso para conseguir tu pieza perfecta sin complicaciones</p>
+            </div>
+
+            <!-- Grid de pasos -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                
+                <!-- Paso 1 -->
+                <div class="text-center bg-gray-50/50 p-6 rounded-2xl border border-gray-100 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 bg-[#2563EB] text-white rounded-full flex items-center justify-center font-bold shadow-sm">
+                        1
+                    </div>
+                    <div class="w-12 h-12 bg-blue-50 text-[#2563EB] rounded-2xl flex items-center justify-center mx-auto mb-4 mt-2">
+                        <i data-lucide="send" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-2">Nos enviás tu idea</h3>
+                    <p class="text-sm text-gray-600">Puede ser un plano, un archivo 3D, un link de internet o una simple descripción detallada.</p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="text-center bg-gray-50/50 p-6 rounded-2xl border border-gray-100 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 bg-[#2563EB] text-white rounded-full flex items-center justify-center font-bold shadow-sm">
+                        2
+                    </div>
+                    <div class="w-12 h-12 bg-blue-50 text-[#2563EB] rounded-2xl flex items-center justify-center mx-auto mb-4 mt-2">
+                        <i data-lucide="file-spreadsheet" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-2">Te enviamos presupuesto</h3>
+                    <p class="text-sm text-gray-600">Analizamos el archivo, material a utilizar y tiempos para darte un valor exacto y sin sorpresas.</p>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="text-center bg-gray-50/50 p-6 rounded-2xl border border-gray-100 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 bg-[#2563EB] text-white rounded-full flex items-center justify-center font-bold shadow-sm">
+                        3
+                    </div>
+                    <div class="w-12 h-12 bg-blue-50 text-[#2563EB] rounded-2xl flex items-center justify-center mx-auto mb-4 mt-2">
+                        <i data-lucide="cog" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-2">Fabricamos la pieza</h3>
+                    <p class="text-sm text-gray-600">Iniciamos la producción controlando capa por capa para asegurar máxima definición y resistencia.</p>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="text-center bg-gray-50/50 p-6 rounded-2xl border border-gray-100 relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 bg-[#2563EB] text-white rounded-full flex items-center justify-center font-bold shadow-sm">
+                        4
+                    </div>
+                    <div class="w-12 h-12 bg-blue-50 text-[#2563EB] rounded-2xl flex items-center justify-center mx-auto mb-4 mt-2">
+                        <i data-lucide="package-check" class="w-6 h-6"></i>
+                    </div>
+                    <h3 class="font-bold text-gray-900 mb-2">Entregamos el producto</h3>
+                    <p class="text-sm text-gray-600">Hacemos un post-procesado prolijo, empaquetamos y te coordinamos la entrega de forma inmediata.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS (Diseño elegante y limpio) -->
+    <section class="py-16 bg-[#F3F4F6]/50 border-t border-gray-100">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="text-center mb-12">
+                <span class="text-sm font-semibold text-[#2563EB] tracking-widest uppercase">Opinión de Clientes</span>
+                <h2 class="text-3xl font-bold text-gray-900 mt-1">Testimonios</h2>
+                <p class="text-gray-500 mt-2 text-sm md:text-base">Lo que dicen quienes ya confían en la precisión de nuestro trabajo</p>
+            </div>
+
+            <!-- Grid de testimonios -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Testimonio 1 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 card-shadow flex flex-col justify-between">
+                    <div>
+                        <!-- Calificación de estrellas -->
+                        <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base italic mb-6">
+                            "Necesitaba un engranaje descatalogado para una batidora de cocina. Les pasé la pieza rota, la diseñaron desde cero y el repuesto calzó perfecto. Muy recomendables y rápidos."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 font-bold flex items-center justify-center text-sm">
+                            MH
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Martín Herrera</h4>
+                            <span class="text-xs text-gray-400">Repuesto Particular</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base italic mb-6">
+                            "Los soportes personalizados para mis auriculares y joysticks quedaron espectaculares en mi escritorio. El material se siente súper firme y con excelente textura."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 font-bold flex items-center justify-center text-sm">
+                            FL
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Facundo Ledesma</h4>
+                            <span class="text-xs text-gray-400">Accesorios Gamer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="bg-white p-6 rounded-2xl border border-gray-100 card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center space-x-1 text-amber-400 mb-4">
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                        </div>
+                        <p class="text-gray-600 text-sm md:text-base italic mb-6">
+                            "Mandamos a pedir 150 llaveros de nuestra marca para un evento corporativo de fin de año. Entregaron en fecha acordada y la calidad del logo quedó súper nítida. Muy profesionales."
+                        </p>
+                    </div>
+                    <div class="flex items-center space-x-3 pt-4 border-t border-gray-100">
+                        <div class="w-10 h-10 rounded-full bg-blue-100 text-blue-600 font-bold flex items-center justify-center text-sm">
+                            VG
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-gray-900 text-sm">Valeria Gómez</h4>
+                            <span class="text-xs text-gray-400">Fundadora de 'VG Deco'</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-gray-400 py-12 border-t border-gray-800">
+        <div class="max-w-6xl mx-auto px-4">
+            
+            <div class="flex flex-col md:flex-row md:justify-between md:items-center border-b border-gray-800 pb-8 mb-8">
+                <!-- Logo -->
+                <div class="flex items-center space-x-2 mb-6 md:mb-0">
+                    <svg class="w-8 h-8 text-[#60A5FA]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path>
+                        <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                        <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                    </svg>
+                    <span class="text-xl font-bold tracking-tight text-white">Nexa<span class="text-[#60A5FA]">Print</span></span>
+                </div>
+
+                <!-- Botones / Enlaces rápidos -->
+                <div class="grid grid-cols-2 sm:flex sm:items-center gap-4 text-sm font-semibold">
+                    <a href="https://wa.me/5491173646548" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150 flex items-center space-x-1.5 py-1">
+                        <i data-lucide="message-square" class="w-4 h-4"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.instagram.com/nexa.print_3d/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150 flex items-center space-x-1.5 py-1">
+                        <i data-lucide="instagram" class="w-4 h-4"></i>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://instant-specialwebs.github.io/Nexa.Print/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150 flex items-center space-x-1.5 py-1">
+                        <i data-lucide="book-open" class="w-4 h-4"></i>
+                        <span>Catálogo</span>
+                    </a>
+                    <a href="https://instant-specialwebs.github.io/calculadora-de-precios-/" target="_blank" rel="noopener noreferrer" class="hover:text-white transition duration-150 flex items-center space-x-1.5 py-1">
+                        <i data-lucide="calculator" class="w-4 h-4"></i>
+                        <span>Calculadora</span>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Copyright e información sutil -->
+            <div class="flex flex-col sm:flex-row justify-between items-center text-xs text-gray-500">
+                <p class="mb-2 sm:mb-0">Nexa Print | Impresión 3D Personalizada</p>
+                <p>&copy; 2026 Nexa Print. Todos los derechos reservados.</p>
+            </div>
+
+        </div>
+    </footer>
+
+
+    <!-- MODAL / CONTENEDOR DE CURSO GRATUITO (Simulación de visualizador PDF de alta gama) -->
+    <div id="courseModal" class="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm hidden flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-2xl rounded-2xl overflow-hidden shadow-2xl flex flex-col max-h-[90vh]">
+            
+            <!-- Cabecera del visualizador -->
+            <div class="p-4 bg-gray-50 border-b border-gray-100 flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <div class="w-7 h-7 bg-red-100 text-red-600 rounded flex items-center justify-center text-xs font-bold">
+                        PDF
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-gray-900 text-sm leading-tight">Fundamentos_de_Impresión_3D_NexaPrint.pdf</h4>
+                        <span class="text-xs text-gray-400">Guía de Lectura Rápida (1.8 MB)</span>
+                    </div>
+                </div>
+                <button onclick="closeCourseModal()" class="p-2 text-gray-400 hover:text-gray-600 rounded-lg hover:bg-gray-100 transition duration-150">
+                    <i data-lucide="x" class="w-5 h-5"></i>
+                </button>
+            </div>
+
+            <!-- Contenido simulado del PDF con visualización de capítulos -->
+            <div class="flex-1 overflow-y-auto p-6 space-y-6">
+                
+                <!-- Portada y descripción -->
+                <div class="border-b border-gray-100 pb-6 text-center">
+                    <span class="text-xs font-semibold text-[#2563EB] bg-blue-50 px-2.5 py-1 rounded-full uppercase tracking-wider">Módulo Gratuito</span>
+                    <h3 class="text-xl font-bold text-gray-900 mt-2">Fundamentos de la Impresión 3D</h3>
+                    <p class="text-sm text-gray-500 mt-1">Nexa Print Academy &bull; Guía práctica para principiantes</p>
+                </div>
+
+                <!-- Índice de contenidos rápido para leer directamente en la web -->
+                <div class="space-y-4">
+                    <h4 class="font-bold text-gray-800 text-sm uppercase tracking-wide">Contenido de la guía:</h4>
+                    
+                    <div class="flex items-start space-x-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
+                        <span class="w-6 h-6 bg-[#60A5FA]/20 text-blue-700 font-bold text-xs rounded-full flex items-center justify-center shrink-0">1</span>
+                        <div>
+                            <h5 class="text-sm font-bold text-gray-900">¿Cómo funciona la impresión FDM?</h5>
+                            <p class="text-xs text-gray-600 mt-0.5">Entendé el proceso de extrusión capa por capa mediante calor y deposición de plástico.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
+                        <span class="w-6 h-6 bg-[#60A5FA]/20 text-blue-700 font-bold text-xs rounded-full flex items-center justify-center shrink-0">2</span>
+                        <div>
+                            <h5 class="text-sm font-bold text-gray-900">Materiales principales: PLA vs. PETG vs. ABS</h5>
+                            <p class="text-xs text-gray-600 mt-0.5">Cuándo elegir filamentos ecológicos y fáciles de imprimir y cuándo optar por resistencia industrial.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start space-x-3 bg-gray-50 p-3.5 rounded-xl border border-gray-100">
+                        <span class="w-6 h-6 bg-[#60A5FA]/20 text-blue-700 font-bold text-xs rounded-full flex items-center justify-center shrink-0">3</span>
+                        <div>
+                            <h5 class="text-sm font-bold text-gray-900">Preparación de archivos (Slicing o Laminado)</h5>
+                            <p class="text-xs text-gray-600 mt-0.5">Parámetros clave: altura de capa, porcentaje de relleno (Infill) y soportes necesarios.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aviso / Invitación sutil de descarga -->
+                <div class="p-4 bg-blue-50/50 rounded-xl border border-blue-100 text-center">
+                    <p class="text-xs text-gray-600">
+                        Diseñamos este material compacto para que puedas consultar dudas rápidas antes de iniciar tus modelados o pedidos.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Acciones de visualizador -->
+            <div class="p-4 bg-gray-50 border-t border-gray-100 flex flex-col sm:flex-row gap-3 items-center justify-between">
+                <button onclick="closeCourseModal()" class="w-full sm:w-auto text-sm text-gray-600 hover:text-gray-900 font-semibold px-4 py-2 rounded-lg">
+                    Cerrar vista previa
+                </button>
+                
+                <!-- Acción de descarga simulada -->
+                <button onclick="downloadPDFSimulated()" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-[#2563EB] hover:bg-blue-700 text-white font-bold px-6 py-2.5 rounded-xl text-sm btn-shadow">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                    <span>Descargar PDF</span>
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- Inicialización de iconos de Lucide -->
+    <script>
+        // Cargar todos los iconos de Lucide presentes en la página
+        lucide.createIcons();
+
+        // Funciones de control del Modal interactivo para el curso PDF
+        function openCourseModal() {
+            const modal = document.getElementById('courseModal');
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden'; // Evitar scroll del fondo
+        }
+
+        function closeCourseModal() {
+            const modal = document.getElementById('courseModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = ''; // Restaurar scroll del fondo
+        }
+
+        // Descarga simulada de archivo
+        function downloadPDFSimulated() {
+            // Se genera un archivo PDF sutil simulado dinámicamente o se descarga una guía representativa de impresión 3D
+            const dummyContent = "%PDF-1.4 ... Fundamentos de la Impresión 3D por Nexa Print";
+            const blob = new Blob([dummyContent], { type: 'application/pdf' });
+            const link = document.createElement('a');
+            link.href = URL.createObjectURL(blob);
+            link.download = "Fundamentos_de_Impresion_3D_NexaPrint.pdf";
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+
+        // Cerrar modal al hacer click fuera del contenedor
+        window.onclick = function(event) {
+            const modal = document.getElementById('courseModal');
+            if (event.target == modal) {
+                closeCourseModal();
+            }
+        }
+    </script>
+</body>
+</html>
